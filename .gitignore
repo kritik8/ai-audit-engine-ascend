@@ -1,0 +1,25 @@
+# Go Engine files
+go-engine/data/
+go-engine/test_engine.exe
+go-engine/go-engine.exe
+go-engine/test_engine
+
+# FastAPI Gateway files
+fastapi-gateway/.venv/
+fastapi-gateway/venv/
+fastapi-gateway/__pycache__/
+fastapi-gateway/.pytest_cache/
+fastapi-gateway/output/
+
+# React Dashboard files
+frontend-dashboard/node_modules/
+frontend-dashboard/dist/
+frontend-dashboard/.eslintcache
+
+# Local CLI Outputs
+output/
+
+# System / IDE
+.vscode/
+.idea/
+.DS_Store
