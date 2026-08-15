@@ -1,0 +1,18 @@
+[
+  {
+    "case_id": "case_5_conflict",
+    "source": "audio",
+    "timestamp": "2026-08-15T12:00:00Z",
+    "content": "{\"defendant\": \"Acme Corp\"}",
+    "event_id": "evt_5_1",
+    "confidence": 0.8
+  },
+  {
+    "case_id": "case_5_conflict",
+    "source": "json",
+    "timestamp": "2026-08-15T12:00:00Z",
+    "content": "{\"defendant\": \"Apex Ltd\"}",
+    "event_id": "evt_5_2",
+    "confidence": 0.95
+  }
+]

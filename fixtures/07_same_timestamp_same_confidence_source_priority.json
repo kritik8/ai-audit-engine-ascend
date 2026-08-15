@@ -1,0 +1,18 @@
+[
+  {
+    "case_id": "case_7_same_ts_same_conf",
+    "source": "audio",
+    "timestamp": "2026-08-15T12:00:00Z",
+    "content": "{\"plaintiff\": \"Alice\"}",
+    "event_id": "evt_7_1",
+    "confidence": 0.85
+  },
+  {
+    "case_id": "case_7_same_ts_same_conf",
+    "source": "transcript",
+    "timestamp": "2026-08-15T12:00:00Z",
+    "content": "{\"plaintiff\": \"Bob\"}",
+    "event_id": "evt_7_2",
+    "confidence": 0.85
+  }
+]

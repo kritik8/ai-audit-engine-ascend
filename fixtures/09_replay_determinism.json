@@ -1,0 +1,10 @@
+[
+  {
+    "case_id": "case_9_replay",
+    "source": "json",
+    "timestamp": "2026-08-15T12:00:00Z",
+    "content": "{\"fact\": \"A\"}",
+    "event_id": "evt_9_1",
+    "confidence": 0.95
+  }
+]

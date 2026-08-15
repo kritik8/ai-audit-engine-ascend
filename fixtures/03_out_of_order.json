@@ -1,0 +1,18 @@
+[
+  {
+    "case_id": "case_3_ooo",
+    "source": "json",
+    "timestamp": "2026-08-15T10:10:00Z",
+    "content": "{\"status\": \"In Progress\"}",
+    "event_id": "evt_3_1",
+    "confidence": 0.9
+  },
+  {
+    "case_id": "case_3_ooo",
+    "source": "json",
+    "timestamp": "2026-08-15T10:00:00Z",
+    "content": "{\"status\": \"Opened\"}",
+    "event_id": "evt_3_2",
+    "confidence": 0.9
+  }
+]

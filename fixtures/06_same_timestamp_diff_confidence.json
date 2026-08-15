@@ -1,0 +1,18 @@
+[
+  {
+    "case_id": "case_6_same_ts_diff_conf",
+    "source": "audio",
+    "timestamp": "2026-08-15T12:00:00Z",
+    "content": "{\"dispute_amount\": \"50000\"}",
+    "event_id": "evt_6_1",
+    "confidence": 0.85
+  },
+  {
+    "case_id": "case_6_same_ts_diff_conf",
+    "source": "transcript",
+    "timestamp": "2026-08-15T12:00:00Z",
+    "content": "{\"dispute_amount\": \"75000\"}",
+    "event_id": "evt_6_2",
+    "confidence": 0.9
+  }
+]

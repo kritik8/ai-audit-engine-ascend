@@ -1,0 +1,18 @@
+[
+  {
+    "case_id": "case_2_duplicate",
+    "source": "json",
+    "timestamp": "2026-08-15T12:00:00Z",
+    "content": "{\"status\": \"Active\"}",
+    "event_id": "evt_2_1",
+    "confidence": 0.9
+  },
+  {
+    "case_id": "case_2_duplicate",
+    "source": "json",
+    "timestamp": "2026-08-15T12:00:00Z",
+    "content": "{\"status\": \"Active\"}",
+    "event_id": "evt_2_1",
+    "confidence": 0.9
+  }
+]

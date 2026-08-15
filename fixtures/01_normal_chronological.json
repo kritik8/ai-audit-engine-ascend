@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "case_1_normal",
+    "source": "json",
+    "timestamp": "2026-08-15T10:00:00Z",
+    "content": "{\"plaintiff\": \"Alice\", \"amount\": \"100\"}",
+    "event_id": "evt_1_1",
+    "confidence": 0.9
+  },
+  {
+    "case_id": "case_1_normal",
+    "source": "transcript",
+    "timestamp": "2026-08-15T10:05:00Z",
+    "content": "{\"defendant\": \"Acme Corp\"}",
+    "event_id": "evt_1_2",
+    "confidence": 0.85
+  },
+  {
+    "case_id": "case_1_normal",
+    "source": "audio",
+    "timestamp": "2026-08-15T10:10:00Z",
+    "content": "{\"hearing_date\": \"2026-09-01\"}",
+    "event_id": "evt_1_3",
+    "confidence": 0.7
+  }
+]
